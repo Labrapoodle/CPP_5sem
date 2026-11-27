@@ -105,12 +105,24 @@ class Invalid : public Expression{
 };
 
 int main(){
-    std::vector<Expression> expressions;
+    std::vector<Expression*> expressions;
     std::vector<int> fold_indices;
 
     std::string exprLine;
     getline(std::cin, exprLine);
+    Expression* ptr;
 
+    for(int i = 0; i < exprLine.length(); i++){
+        char ch = exprLine[i];
+        switch(ch){
+            case ' ':
+            case '\t':
+                i++;
+                break;
+            case '(':
+                
+        }
+    }
 
 
 
